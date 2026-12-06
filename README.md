@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Nishigandha Sawant — data science, AI/ML, GenAI" />
+<img src="./header.svg" width="100%" alt="Nishigandha Sawant — data science, AI/ML, GenAI" />
 
 </div>
 
@@ -14,7 +14,7 @@ Final-year Data Science Engineering student at APSIT (AIML Honours), interning i
 
 <div align="center">
 
-<img src="./assets/projects-galaxy.svg" width="100%" alt="All my repositories as planets orbiting a spiral galaxy" />
+<img src="./projects-galaxy.svg" width="100%" alt="All my repositories as planets orbiting a spiral galaxy" />
 
 </div>
 
