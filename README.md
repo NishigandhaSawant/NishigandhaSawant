@@ -8,7 +8,7 @@
 
 ## About
 
-Final-year Data Science Engineering student at APSIT (AIML Honours), interning in GenAI at Capricorn Tech. I build machine learning projects around data quality, healthcare and real-time computer vision, and I share the work as I go.
+Final-year Data Science Engineering student at APSIT (AIML Honours). I build machine learning projects around data quality, healthcare and real-time computer vision, and I share the work as I go.
 
 ## Projects
 
@@ -20,11 +20,11 @@ Final-year Data Science Engineering student at APSIT (AIML Honours), interning i
 
 ## What the main projects do
 
-**[DataSentinel-2026](https://github.com/NishigandhaSawant/DataSentinel-2026)**: a data quality pipeline that preprocesses raw data, then detects outliers and anomalies (Isolation Forest and more), with PII kept in a local vault instead of the cloud.
-
 **[FemAI](https://github.com/NishigandhaSawant/FemAI)**: a PCOS risk-awareness web app where a symptom questionnaire feeds a scikit-learn Linear SVM screening model, alongside a wellness dashboard. It is an educational prototype, not a diagnostic tool.
 
 **[curanet](https://github.com/NishigandhaSawant/curanet)**: a hospital network and emergency response platform with live GPS ambulance tracking, smart OPD queues and ICU bed availability.
+
+**[DataSentinel-2026](https://github.com/NishigandhaSawant/DataSentinel-2026)**: a data quality pipeline that preprocesses raw data, then detects outliers and anomalies (Isolation Forest and more), with PII kept in a local vault instead of the cloud.
 
 ## Toolkit
 
